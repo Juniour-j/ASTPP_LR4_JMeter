@@ -1,0 +1,4 @@
+*.log
+jmeter.log
+results/new_*
+results/demo*

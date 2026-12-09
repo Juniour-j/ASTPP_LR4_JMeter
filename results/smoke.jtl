@@ -1,0 +1,269 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796072329000,1014,-690,200,OK,Thread Group 1-1,text,true,,20411,485,1,1,https://amath.lp.edu.ua/ua/,1009,0,722
+1796072330035,31,-693,200,OK,Thread Group 1-1,text,true,,2869,482,1,1,https://amath.lp.edu.ua/_next/static/chunks/webpack-8cd85a524ff7524f.js,31,0,0
+1796072330068,40,-692,200,OK,Thread Group 1-1,text,true,,6866,486,1,1,https://amath.lp.edu.ua/_next/static/css/dca6598743642628.css,40,0,0
+1796072330110,26,-696,200,OK,Thread Group 1-1,text,true,,804,468,1,1,https://amath.lp.edu.ua/_next/static/chunks/main-app-ff5200ac66e83d4b.js,26,0,0
+1796072330142,42,-694,200,OK,Thread Group 1-1,text,true,,5649,486,1,1,https://amath.lp.edu.ua/_next/static/css/84d62fa449e57e0d.css,42,0,0
+1796072330186,66,-691,200,OK,Thread Group 1-1,text,true,,62260,468,1,1,https://amath.lp.edu.ua/_next/static/chunks/4bd1b696-8d05ff69e32657fe.js,45,0,0
+1796072330254,67,-695,200,OK,Thread Group 1-1,text,true,,55088,464,1,1,https://amath.lp.edu.ua/_next/static/chunks/1517-a20821bd27ee9257.js,31,0,0
+1796072330322,32,-698,200,OK,Thread Group 1-1,text,true,,6040,464,1,1,https://amath.lp.edu.ua/_next/static/chunks/4742-2b53fe697e4dcb97.js,32,0,0
+1796072330356,77,-700,200,OK,Thread Group 1-1,text,true,,10457,464,1,1,https://amath.lp.edu.ua/_next/static/chunks/7396-eb85ab6449b4f4c2.js,77,0,0
+1796072330435,38,-697,200,OK,Thread Group 1-1,text,true,,22136,468,1,1,https://amath.lp.edu.ua/_next/static/chunks/13b76428-250fb8d199f8d754.js,36,0,0
+1796072330474,29,-699,200,OK,Thread Group 1-1,text,true,,28156,463,1,1,https://amath.lp.edu.ua/_next/static/chunks/510-9b9889b8cdb6c41d.js,27,0,0
+1796072330504,30,-701,200,OK,Thread Group 1-1,text,true,,5875,464,1,1,https://amath.lp.edu.ua/_next/static/chunks/1593-9e100221c38f3f44.js,30,0,0
+1796072330536,25,-704,200,OK,Thread Group 1-1,text,true,,5284,483,1,1,https://amath.lp.edu.ua/_next/static/chunks/app/%5Blocale%5D/layout-c6f54f6453d8c15d.js,25,0,0
+1796072330563,30,-702,200,OK,Thread Group 1-1,text,true,,18484,464,1,1,https://amath.lp.edu.ua/_next/static/chunks/7266-df087a1664b13941.js,29,0,0
+1796072330595,28,-703,200,OK,Thread Group 1-1,text,true,,15061,464,1,1,https://amath.lp.edu.ua/_next/static/chunks/4571-c718a10812adcc25.js,27,0,0
+1796072330624,25,-705,200,OK,Thread Group 1-1,text,true,,2066,481,1,1,https://amath.lp.edu.ua/_next/static/chunks/app/%5Blocale%5D/page-3eb31466535c513d.js,24,0,0
+1796072330650,26,-712,200,OK,Thread Group 1-1,bin,true,,9631,533,1,1,https://amath.lp.edu.ua/assets/images/ua.png,25,0,0
+1796072330678,27,-709,200,OK,Thread Group 1-1,bin,true,,40784,554,1,1,https://amath.lp.edu.ua/assets/images/intro_label_transparent.png,26,0,0
+1796072330706,27,-711,200,OK,Thread Group 1-1,bin,true,,44092,533,1,1,https://amath.lp.edu.ua/assets/images/en.png,25,0,0
+1796072330735,48,-713,200,OK,Thread Group 1-1,bin,true,,49121,551,1,1,https://amath.lp.edu.ua/uploads/images/1733386931727-osvit.jpg,26,0,0
+1796072330784,51,-710,200,OK,Thread Group 1-1,bin,true,,92610,541,1,1,https://amath.lp.edu.ua/assets/images/am_newlogo.png,25,0,0
+1796072330836,26,-715,200,OK,Thread Group 1-1,bin,true,,40163,548,1,1,https://amath.lp.edu.ua/uploads/images/1733386937850-ES.jpg,24,0,0
+1796072330863,27,-714,200,OK,Thread Group 1-1,bin,true,,39269,555,1,1,https://amath.lp.edu.ua/uploads/images/1733386934920-softserve.jpg,25,0,0
+1796072330892,32,-716,200,OK,Thread Group 1-1,text,true,,2140,445,1,1,https://amath.lp.edu.ua/api/settings/1,31,0,0
+1796072330927,25,-724,308,Permanent Redirect,Thread Group 1-1,,true,,230,718,1,1,https://amath.lp.edu.ua/ua/history?_rsc=1b1ie,25,0,0
+1796072330953,25,-725,308,Permanent Redirect,Thread Group 1-1,,true,,239,721,1,1,https://amath.lp.edu.ua/ua/department?_rsc=1b1ie,25,0,0
+1796072330979,25,-726,308,Permanent Redirect,Thread Group 1-1,,true,,224,716,1,1,https://amath.lp.edu.ua/ua/heads?_rsc=1b1ie,25,0,0
+1796072331005,84,-718,200,OK,Thread Group 1-1,text,true,,108991,445,1,1,https://amath.lp.edu.ua/api/posts/news,40,0,0
+1796072331090,30,-730,308,Permanent Redirect,Thread Group 1-1,,true,,236,720,1,1,https://amath.lp.edu.ua/ua/graduates?_rsc=1b1ie,30,0,0
+1796072331121,26,-729,308,Permanent Redirect,Thread Group 1-1,,true,,233,719,1,1,https://amath.lp.edu.ua/ua/magazine?_rsc=1b1ie,26,0,0
+1796072331148,32,-732,200,OK,Thread Group 1-1,text,true,,714,708,1,1,https://amath.lp.edu.ua/ua/history/,32,0,0
+1796072331182,75,-723,200,OK,Thread Group 1-1,bin,true,,118837,569,1,1,https://amath.lp.edu.ua/uploads/images/1744174214491-IMG_20240531_111635_782.jpg,24,0,0
+1796072331259,198,-706,200,OK,Thread Group 1-1,bin,true,,444989,592,1,1,https://amath.lp.edu.ua/_next/static/media/main_building.a4f4c0de.jpg,27,0,0
+1796072331459,31,-736,200,OK,Thread Group 1-1,text,true,,725,711,1,1,https://amath.lp.edu.ua/ua/department/,31,0,0
+1796072331492,32,-737,200,OK,Thread Group 1-1,text,true,,696,706,1,1,https://amath.lp.edu.ua/ua/heads/,31,0,0
+1796072331525,29,-739,200,OK,Thread Group 1-1,bin,true,,41017,551,1,1,https://amath.lp.edu.ua/uploads/images/1790862920370-37670.jpg,27,0,0
+1796072331556,44,-738,200,OK,Thread Group 1-1,bin,true,,75182,601,1,1,https://amath.lp.edu.ua/uploads/images/1793513344239-%D1%84%D0%BE%D1%82%D0%BE1%D1%84%D0%BC%D0%B0%D0%BB%D0%B5.jpg,24,0,0
+1796072331602,48,-740,200,OK,Thread Group 1-1,bin,true,,118821,571,1,1,https://amath.lp.edu.ua/uploads/images/1789650737710-photo_2026-09-15_23-27-48.jpg,24,0,0
+1796072331651,31,-751,200,OK,Thread Group 1-1,text,true,,717,709,1,1,https://amath.lp.edu.ua/ua/magazine/,30,0,0
+1796072331683,48,-742,200,OK,Thread Group 1-1,bin,true,,92137,571,1,1,https://amath.lp.edu.ua/uploads/images/1787738056408-photo_2026-08-26_11-12-51.jpg,26,0,0
+1796072331732,30,-752,200,OK,Thread Group 1-1,text,true,,711,710,1,1,https://amath.lp.edu.ua/ua/graduates/,30,0,0
+1796072331763,29,-756,308,Permanent Redirect,Thread Group 1-1,,true,,315,746,1,1,https://amath.lp.edu.ua/ua/svit-prykladnoyi-matematyky-u-video?_rsc=1b1ie,28,0,0
+1796072331793,26,-757,308,Permanent Redirect,Thread Group 1-1,,true,,300,741,1,1,https://amath.lp.edu.ua/ua/interv-yu-studentiv-kafedry-pm?_rsc=1b1ie,26,0,0
+1796072331819,40,-758,308,Permanent Redirect,Thread Group 1-1,,true,,233,719,1,1,https://amath.lp.edu.ua/ua/teachers?_rsc=1b1ie,40,0,0
+1796072331860,73,-743,200,OK,Thread Group 1-1,bin,true,,179630,571,1,1,https://amath.lp.edu.ua/uploads/images/1785912579209-%D1%84%D0%BE%D1%82%D0%BE3.jpg,28,0,0
+1796072331934,25,-759,308,Permanent Redirect,Thread Group 1-1,,true,,291,738,1,1,https://amath.lp.edu.ua/ua/galleries/kafedri-40-rokiv!?_rsc=1b1ie,25,0,0
+1796072331960,99,-741,200,OK,Thread Group 1-1,bin,true,,232926,571,1,1,https://amath.lp.edu.ua/uploads/images/1788871767347-%D1%84%D0%BE%D1%82%D0%BE1.JPG,31,0,0
+1796072332061,25,-760,308,Permanent Redirect,Thread Group 1-1,,true,,342,755,1,1,https://amath.lp.edu.ua/ua/galleries/-naikraschyipidruchnyk----galereya?_rsc=1b1ie,25,0,0
+1796072332087,31,-762,200,OK,Thread Group 1-1,text,true,,820,736,1,1,https://amath.lp.edu.ua/ua/svit-prykladnoyi-matematyky-u-video/,31,0,0
+1796072332120,30,-763,200,OK,Thread Group 1-1,text,true,,801,731,1,1,https://amath.lp.edu.ua/ua/interv-yu-studentiv-kafedry-pm/,30,0,0
+1796072332152,36,-767,200,OK,Thread Group 1-1,text,true,,707,709,1,1,https://amath.lp.edu.ua/ua/teachers/,35,0,0
+1796072332190,34,-769,200,OK,Thread Group 1-1,text,true,,792,728,1,1,https://amath.lp.edu.ua/ua/galleries/kafedri-40-rokiv!/,34,0,0
+1796072332226,34,-770,200,OK,Thread Group 1-1,text,true,,854,745,1,1,https://amath.lp.edu.ua/ua/galleries/-naikraschyipidruchnyk----galereya/,34,0,0
+1796072332261,24,-771,308,Permanent Redirect,Thread Group 1-1,,true,,330,751,1,1,https://amath.lp.edu.ua/ua/galleries/dual'na-osvita-spil'no-z-kompa?_rsc=1b1ie,24,0,0
+1796072332286,25,-772,308,Permanent Redirect,Thread Group 1-1,,true,,330,751,1,1,https://amath.lp.edu.ua/ua/galleries/programa-podviinyh-dyplomiv-ka?_rsc=1b1ie,25,0,0
+1796072332313,27,-773,308,Permanent Redirect,Thread Group 1-1,,true,,221,715,1,1,https://amath.lp.edu.ua/ua/aapr?_rsc=1b1ie,27,0,0
+1796072332341,25,-774,308,Permanent Redirect,Thread Group 1-1,,true,,333,752,1,1,https://amath.lp.edu.ua/ua/2025-spetsialnist-f1-prykladna-matematyka?_rsc=1b1ie,25,0,0
+1796072332367,31,-775,308,Permanent Redirect,Thread Group 1-1,,true,,270,731,1,1,https://amath.lp.edu.ua/ua/educational-programs?_rsc=1b1ie,31,0,0
+1796072332398,31,-776,200,OK,Thread Group 1-1,text,true,,839,741,1,1,https://amath.lp.edu.ua/ua/galleries/dual'na-osvita-spil'no-z-kompa/,30,0,0
+1796072332430,28,-777,200,OK,Thread Group 1-1,text,true,,838,741,1,1,https://amath.lp.edu.ua/ua/galleries/programa-podviinyh-dyplomiv-ka/,28,0,0
+1796072332459,32,-778,200,OK,Thread Group 1-1,text,true,,702,705,1,1,https://amath.lp.edu.ua/ua/aapr/,32,0,0
+1796072332492,28,-779,200,OK,Thread Group 1-1,text,true,,843,742,1,1,https://amath.lp.edu.ua/ua/2025-spetsialnist-f1-prykladna-matematyka/,28,0,0
+1796072332522,32,-781,200,OK,Thread Group 1-1,text,true,,754,721,1,1,https://amath.lp.edu.ua/ua/educational-programs/,31,0,0
+1796072332555,25,-783,308,Permanent Redirect,Thread Group 1-1,,true,,252,725,1,1,https://amath.lp.edu.ua/ua/dual-education?_rsc=1b1ie,25,0,0
+1796072332581,26,-782,308,Permanent Redirect,Thread Group 1-1,,true,,239,721,1,1,https://amath.lp.edu.ua/ua/coursemaps?_rsc=1b1ie,25,0,0
+1796072332608,26,-785,308,Permanent Redirect,Thread Group 1-1,,true,,236,720,1,1,https://amath.lp.edu.ua/ua/companies?_rsc=1b1ie,26,0,0
+1796072332635,26,-787,308,Permanent Redirect,Thread Group 1-1,,true,,239,721,1,1,https://amath.lp.edu.ua/ua/invitation?_rsc=1b1ie,26,0,0
+1796072332662,28,-788,308,Permanent Redirect,Thread Group 1-1,,true,,276,733,1,1,https://amath.lp.edu.ua/ua/finansovyi-inzhyniryng?_rsc=1b1ie,28,0,0
+1796072332691,28,-789,200,OK,Thread Group 1-1,text,true,,739,715,1,1,https://amath.lp.edu.ua/ua/dual-education/,28,0,0
+1796072332721,42,-790,200,OK,Thread Group 1-1,text,true,,7692,711,1,1,https://amath.lp.edu.ua/ua/coursemaps/,41,0,0
+1796072332764,31,-791,200,OK,Thread Group 1-1,text,true,,711,710,1,1,https://amath.lp.edu.ua/ua/companies/,30,0,0
+1796072332796,28,-793,200,OK,Thread Group 1-1,text,true,,724,711,1,1,https://amath.lp.edu.ua/ua/invitation/,28,0,0
+1796072332826,28,-795,200,OK,Thread Group 1-1,text,true,,771,723,1,1,https://amath.lp.edu.ua/ua/finansovyi-inzhyniryng/,28,0,0
+1796072332855,24,-796,308,Permanent Redirect,Thread Group 1-1,,true,,221,715,1,1,https://amath.lp.edu.ua/ua/dual?_rsc=1b1ie,24,0,0
+1796072332881,23,-797,308,Permanent Redirect,Thread Group 1-1,,true,,239,721,1,1,https://amath.lp.edu.ua/ua/vstup-2025?_rsc=1b1ie,23,0,0
+1796072332905,32,-800,200,OK,Thread Group 1-1,text,true,,726,711,1,1,https://amath.lp.edu.ua/ua/vstup-2025/,32,0,0
+1796072332938,32,-801,200,OK,Thread Group 1-1,text,true,,702,705,1,1,https://amath.lp.edu.ua/ua/dual/,31,0,0
+1796072324859,3841,01 Головна,200,"Number of samples in transaction : 77, number of failing samples : 0",Thread Group 1-1,,true,,2027253,48734,1,1,null,3258,4269,722
+1796072337406,31,-829,308,Permanent Redirect,Thread Group 1-1,,true,,369,764,1,1,https://amath.lp.edu.ua/ua/posts/yuliya-seti-%E2%80%94-uchasnytsya-mizhnarodnogo?_rsc=1b1ie,31,0,0
+1796072337439,27,-830,308,Permanent Redirect,Thread Group 1-1,,true,,357,760,1,1,https://amath.lp.edu.ua/ua/posts/lito--yake-rozshyryuye-goryzonty--studentky?_rsc=1b1ie,27,0,0
+1796072337468,27,-832,308,Permanent Redirect,Thread Group 1-1,,true,,378,767,1,1,https://amath.lp.edu.ua/ua/posts/pochatok-velykoyi-students'koyi-istoriyi--posvyata?_rsc=1b1ie,27,0,0
+1796072337497,28,-831,308,Permanent Redirect,Thread Group 1-1,,true,,318,747,1,1,https://amath.lp.edu.ua/ua/posts/it-arena-2026-ochyma-studentiv?_rsc=1b1ie,27,0,0
+1796072337526,29,-833,308,Permanent Redirect,Thread Group 1-1,,true,,378,767,1,1,https://amath.lp.edu.ua/ua/posts/zaproshuyemo-na-urochystu-zustrich-pershokursnykiv?_rsc=1b1ie,28,0,0
+1796072337557,28,-834,200,OK,Thread Group 1-1,text,true,,891,754,1,1,https://amath.lp.edu.ua/ua/posts/yuliya-seti-%E2%80%94-uchasnytsya-mizhnarodnogo/,28,0,0
+1796072337587,32,-836,200,OK,Thread Group 1-1,text,true,,826,737,1,1,https://amath.lp.edu.ua/ua/posts/it-arena-2026-ochyma-studentiv/,31,0,0
+1796072337626,30,-835,200,OK,Thread Group 1-1,text,true,,874,750,1,1,https://amath.lp.edu.ua/ua/posts/lito--yake-rozshyryuye-goryzonty--studentky/,30,0,0
+1796072337659,34,-837,200,OK,Thread Group 1-1,text,true,,896,757,1,1,https://amath.lp.edu.ua/ua/posts/pochatok-velykoyi-students'koyi-istoriyi--posvyata/,34,0,0
+1796072337696,34,-838,200,OK,Thread Group 1-1,text,true,,900,757,1,1,https://amath.lp.edu.ua/ua/posts/zaproshuyemo-na-urochystu-zustrich-pershokursnykiv/,33,0,0
+1796072337732,28,-840,308,Permanent Redirect,Thread Group 1-1,,true,,348,757,1,1,https://amath.lp.edu.ua/ua/posts/vypusk-bakalavriv-%E2%80%93-2026-kafedry?_rsc=1b1ie,28,0,0
+1796072337761,38,-841,200,OK,Thread Group 1-1,text,true,,865,747,1,1,https://amath.lp.edu.ua/ua/posts/vypusk-bakalavriv-%E2%80%93-2026-kafedry/,38,0,0
+1796072332971,366,02 Прокрутка до новин,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-1,,true,,7400,9064,1,1,null,362,4465,0
+1796072340265,183,-843,200,OK,Thread Group 1-1,text,true,,4333,954,1,1,https://amath.lp.edu.ua/ua/posts/yuliya-seti-%E2%80%94-uchasnytsya-mizhnarodnogo/?_rsc=f0q0a,182,0,0
+1796072340462,24,-846,200,OK,Thread Group 1-1,text,true,,2362,501,1,1,https://amath.lp.edu.ua/_next/static/chunks/app/%5Blocale%5D/posts/%5Bwebpath%5D/page-b87f1938223a3093.js,23,0,0
+1796072340487,36,-845,200,OK,Thread Group 1-1,text,true,,11025,464,1,1,https://amath.lp.edu.ua/_next/static/chunks/6693-3e83f4c13b881fde.js,36,0,0
+1796072340525,24,-848,200,OK,Thread Group 1-1,text,true,,1520,486,1,1,https://amath.lp.edu.ua/_next/static/css/ae4ed9c503fd1e33.css,24,0,0
+1796072340551,74,-847,200,OK,Thread Group 1-1,bin,true,,117565,577,1,1,https://amath.lp.edu.ua/uploads/images/1793513383045-%D1%84%D0%BE%D1%82%D0%BE8%D1%84.jpg,24,0,0
+1796072340626,57,-849,200,OK,Thread Group 1-1,bin,true,,72248,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512790261-%D1%84%D0%BE%D1%82%D0%BE1%D1%84.jpg,33,0,0
+1796072340684,52,-852,200,OK,Thread Group 1-1,bin,true,,80494,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512820556-%D1%84%D0%BE%D1%82%D0%BE6%D1%84.jpg,26,0,0
+1796072340738,46,-851,200,OK,Thread Group 1-1,bin,true,,91270,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512794291-%D1%84%D0%BE%D1%82%D0%BE2%D1%84.jpg,24,0,0
+1796072340785,48,-854,200,OK,Thread Group 1-1,bin,true,,101035,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512801573-%D1%84%D0%BE%D1%82%D0%BE3%D1%84.jpg,25,0,0
+1796072340835,50,-853,200,OK,Thread Group 1-1,bin,true,,130098,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512824929-%D1%84%D0%BE%D1%82%D0%BE7%D1%84.jpg,24,0,0
+1796072340887,68,-850,200,OK,Thread Group 1-1,bin,true,,152462,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512813429-%D1%84%D0%BE%D1%82%D0%BE5%D1%84.jpg,23,0,0
+1796072340957,54,-856,200,OK,Thread Group 1-1,bin,true,,117565,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512828784-%D1%84%D0%BE%D1%82%D0%BE8%D1%84.jpg,30,0,0
+1796072341012,69,-855,200,OK,Thread Group 1-1,bin,true,,152629,577,1,1,https://amath.lp.edu.ua/uploads/images/1793512806398-%D1%84%D0%BE%D1%82%D0%BE4%D1%84.jpg,23,0,0
+1796072337801,785,03 Новина,200,"Number of samples in transaction : 13, number of failing samples : 0",Thread Group 1-1,,true,,1034606,7598,1,1,null,497,2496,0
+1796072343136,53,-860,200,OK,Thread Group 1-1,text,true,,3434,828,1,1,https://amath.lp.edu.ua/ua/department/?_rsc=9ykde,53,0,0
+1796072343191,95,-861,200,OK,Thread Group 1-1,bin,true,,130828,565,1,1,https://amath.lp.edu.ua/uploads/images/1733395357243-teachers.jpg,45,0,0
+1796072341083,148,04 Про кафедру,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,134262,1393,1,1,null,98,2055,0
+1796072347150,57,-862,200,OK,Thread Group 1-1,text,true,,5288,747,1,1,https://amath.lp.edu.ua/ua/teachers/?_rsc=93ys9,57,0,0
+1796072347210,73,-867,200,OK,Thread Group 1-1,bin,true,,55050,593,1,1,https://amath.lp.edu.ua/uploads/images/1738866469922-%D0%A1%D0%B5%D1%82%D1%96%D0%AE%D0%9E.jpg,49,0,0
+1796072347285,24,-874,304,Not Modified,Thread Group 1-1,,true,,281,673,1,1,https://amath.lp.edu.ua/uploads/images/1738866469922-%D0%A1%D0%B5%D1%82%D1%96%D0%AE%D0%9E.jpg,0,0,0
+1796072347311,83,-863,200,OK,Thread Group 1-1,bin,true,,134065,622,1,1,https://amath.lp.edu.ua/uploads/images/1687743632726-%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%87%D0%91%D0%9C_card.png,24,0,0
+1796072347396,75,-866,200,OK,Thread Group 1-1,bin,true,,138290,598,1,1,https://amath.lp.edu.ua/uploads/images/1687746948534-%D0%A0%D0%B8%D0%B6%D0%B0%D0%86%D0%92_card.png,28,0,0
+1796072347472,73,-864,200,OK,Thread Group 1-1,bin,true,,137364,604,1,1,https://amath.lp.edu.ua/uploads/images/1687750392395-%D0%9F%D1%96%D0%B7%D1%8E%D1%80%D0%AF%D0%92_card.png,25,0,0
+1796072347549,74,-865,200,OK,Thread Group 1-1,bin,true,,141317,598,1,1,https://amath.lp.edu.ua/uploads/images/1687741647714-%D0%91%D1%83%D0%BD%D1%8C%D0%A0%D0%90_card.png,25,0,0
+1796072347625,26,-869,304,Not Modified,Thread Group 1-1,,true,,282,685,1,1,https://amath.lp.edu.ua/uploads/images/1687750392395-%D0%9F%D1%96%D0%B7%D1%8E%D1%80%D0%AF%D0%92_card.png,0,0,0
+1796072347652,101,-868,200,OK,Thread Group 1-1,bin,true,,221970,562,1,1,https://amath.lp.edu.ua/uploads/images/1701166634684-dudka.jpg,30,0,0
+1796072347756,24,-870,304,Not Modified,Thread Group 1-1,,true,,282,703,1,1,https://amath.lp.edu.ua/uploads/images/1687743632726-%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%87%D0%91%D0%9C_card.png,0,0,0
+1796072347782,24,-872,304,Not Modified,Thread Group 1-1,,true,,282,679,1,1,https://amath.lp.edu.ua/uploads/images/1687746948534-%D0%A0%D0%B8%D0%B6%D0%B0%D0%86%D0%92_card.png,0,0,0
+1796072347808,26,-875,200,OK,Thread Group 1-1,bin,true,,18408,569,1,1,https://amath.lp.edu.ua/uploads/images/1687742704130-x-Kostrobiy-PP.jpg,26,0,0
+1796072347835,24,-871,304,Not Modified,Thread Group 1-1,,true,,282,679,1,1,https://amath.lp.edu.ua/uploads/images/1687741647714-%D0%91%D1%83%D0%BD%D1%8C%D0%A0%D0%90_card.png,0,0,0
+1796072347861,24,-873,304,Not Modified,Thread Group 1-1,,true,,282,643,1,1,https://amath.lp.edu.ua/uploads/images/1701166634684-dudka.jpg,0,0,0
+1796072347888,25,-876,200,OK,Thread Group 1-1,bin,true,,21495,579,1,1,https://amath.lp.edu.ua/uploads/images/1789101446361-%D0%BC%D0%B0%D0%BB%D0%B5.jpg,25,0,0
+1796072347915,31,-880,200,OK,Thread Group 1-1,bin,true,,14849,615,1,1,https://amath.lp.edu.ua/uploads/images/1687749957831-%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D1%87%D1%83%D0%BA%D0%9C%D0%92.jpg,31,0,0
+1796072347950,45,-878,200,OK,Thread Group 1-1,bin,true,,75627,562,1,1,https://amath.lp.edu.ua/uploads/images/1687869815143-Kushnir.png,24,0,0
+1796072347997,57,-877,200,OK,Thread Group 1-1,bin,true,,77178,640,1,1,https://amath.lp.edu.ua/uploads/images/1739287539154-%D0%9F%D1%96%D1%81%D0%BA%D0%BE%D0%B7%D1%83%D0%B1%D0%99%D0%97_%D0%BC%D0%B0%D0%BB%D0%B5.jpg,26,0,0
+1796072348055,26,-883,200,OK,Thread Group 1-1,bin,true,,8788,564,1,1,https://amath.lp.edu.ua/uploads/images/1777488509992-99_%D0%BC.jpg,26,0,0
+1796072348084,47,-879,200,OK,Thread Group 1-1,bin,true,,87585,659,1,1,https://amath.lp.edu.ua/uploads/images/1739809841979-%D1%84%D0%BE%D1%82%D0%BE_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%BC%D0%B0%D0%BB%D0%B5.jpg,25,0,0
+1796072348134,53,-881,200,OK,Thread Group 1-1,bin,true,,121208,602,1,1,https://amath.lp.edu.ua/uploads/images/1687748600544-%D0%92%D0%BE%D0%B7%D0%BD%D0%B0%D0%A1%D0%9C_card.png,26,0,0
+1796072348188,52,-882,200,OK,Thread Group 1-1,bin,true,,120338,620,1,1,https://amath.lp.edu.ua/uploads/images/1687744149153-%D0%93%D0%B0%D0%B9%D0%B4%D1%83%D1%87%D0%BE%D0%BA%D0%9E%D0%92_card.png,26,0,0
+1796072348242,46,-887,200,OK,Thread Group 1-1,bin,true,,84915,587,1,1,https://amath.lp.edu.ua/uploads/images/1739864283975-16012102%D0%BC%D0%B0%D0%BB%D0%B5.JPG,24,0,0
+1796072348290,49,-885,200,OK,Thread Group 1-1,bin,true,,120156,632,1,1,https://amath.lp.edu.ua/uploads/images/1687745380447-%D0%9B%D1%8E%D0%B1%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%D0%91%D0%91_card.png,26,0,0
+1796072348341,50,-884,200,OK,Thread Group 1-1,bin,true,,122678,608,1,1,https://amath.lp.edu.ua/uploads/images/1687745846254-%D0%9C%D0%B0%D0%BD%D0%B7%D1%96%D0%B9%D0%9E%D0%A1_card.png,25,0,0
+1796072348393,49,-886,200,OK,Thread Group 1-1,bin,true,,128108,644,1,1,https://amath.lp.edu.ua/uploads/images/1687746265019-%D0%9F%D0%B0%D0%B1%D0%B8%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%D0%92%D0%92_card.png,24,0,0
+1796072348444,29,-889,200,OK,Thread Group 1-1,bin,true,,57184,621,1,1,https://amath.lp.edu.ua/uploads/images/1740000443418-%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%A1%D0%B5%D0%BD%D0%B8%D0%BA.jpg,27,0,0
+1796072348475,25,-892,200,OK,Thread Group 1-1,bin,true,,16904,568,1,1,https://amath.lp.edu.ua/uploads/images/1687748059039-x-Ukhanska-OM.jpg,24,0,0
+1796072348501,50,-888,200,OK,Thread Group 1-1,bin,true,,118514,620,1,1,https://amath.lp.edu.ua/uploads/images/1687746636933-%D0%9F%D0%BE%D0%BB%D1%8C%D0%BE%D0%B2%D0%B8%D0%B9%D0%92%D0%84_card.png,24,0,0
+1796072348553,26,-893,200,OK,Thread Group 1-1,bin,true,,54304,640,1,1,https://amath.lp.edu.ua/uploads/images/1739289178052-%D0%92%D1%96%D0%B7%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%9E%D0%92_%D0%BC%D0%B0%D0%BB%D0%B5.jpg,24,0,0
+1796072348582,26,-895,200,OK,Thread Group 1-1,bin,true,,13795,585,1,1,https://amath.lp.edu.ua/uploads/images/1778746216121-%D1%84%D0%BE%D1%82%D0%BE%D0%BC.jpg,26,0,0
+1796072348610,48,-890,200,OK,Thread Group 1-1,bin,true,,129111,614,1,1,https://amath.lp.edu.ua/uploads/images/1687747450501-%D0%A2%D0%BE%D0%BF%D0%B8%D0%BB%D0%BA%D0%BE%D0%9F%D0%86_card.png,26,0,0
+1796072348660,26,-896,200,OK,Thread Group 1-1,bin,true,,26499,585,1,1,https://amath.lp.edu.ua/uploads/images/1789737244029-%D0%BC%D0%B0%D0%BB%D0%B5%D0%9C.jpg,25,0,0
+1796072348688,48,-891,200,OK,Thread Group 1-1,bin,true,,153711,638,1,1,https://amath.lp.edu.ua/uploads/images/1687749110158-%D0%AF%D0%BD%D1%96%D1%88%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%D0%92%D0%A1_card.png,24,0,0
+1796072348738,44,-894,200,OK,Thread Group 1-1,bin,true,,90738,580,1,1,https://amath.lp.edu.ua/uploads/images/1757359865782-PXL_20250908_113357251.MP.jpg,23,0,0
+1796072348784,25,-899,308,Permanent Redirect,Thread Group 1-1,,true,,276,819,1,1,https://amath.lp.edu.ua/ua/teachers/markovych-b-m?_rsc=5yo0b,25,0,0
+1796072348810,27,-898,200,OK,Thread Group 1-1,bin,true,,28490,607,1,1,https://amath.lp.edu.ua/uploads/images/1789651549280-1727012703140%E2%80%93%D0%BA%D0%BE%D0%BF%D1%96%D1%8F.jpg,26,0,0
+1796072348838,24,-901,308,Permanent Redirect,Thread Group 1-1,,true,,270,817,1,1,https://amath.lp.edu.ua/ua/teachers/pizyur-ya-v?_rsc=5yo0b,24,0,0
+1796072348864,25,-900,308,Permanent Redirect,Thread Group 1-1,,true,,261,814,1,1,https://amath.lp.edu.ua/ua/teachers/bun'-r-a?_rsc=5yo0b,25,0,0
+1796072348891,27,-902,308,Permanent Redirect,Thread Group 1-1,,true,,264,815,1,1,https://amath.lp.edu.ua/ua/teachers/ryzha-i-a?_rsc=5yo0b,27,0,0
+1796072348919,53,-897,200,OK,Thread Group 1-1,bin,true,,102785,624,1,1,https://amath.lp.edu.ua/uploads/images/1727503397254-%D0%A2%D0%B0%D0%B9%D1%81%D1%82%D1%80%D0%B0%20%D0%BC%D0%B0%D0%BB%D0%B5.JPG,25,0,0
+1796072348974,24,-903,308,Permanent Redirect,Thread Group 1-1,,true,,264,815,1,1,https://amath.lp.edu.ua/ua/teachers/seti-yu-o?_rsc=5yo0b,23,0,0
+1796072348999,48,-904,200,OK,Thread Group 1-1,text,true,,10797,809,1,1,https://amath.lp.edu.ua/ua/teachers/markovych-b-m/,47,0,0
+1796072349049,54,-906,200,OK,Thread Group 1-1,text,true,,11319,807,1,1,https://amath.lp.edu.ua/ua/teachers/pizyur-ya-v/,53,0,0
+1796072349105,64,-905,200,OK,Thread Group 1-1,text,true,,14563,804,1,1,https://amath.lp.edu.ua/ua/teachers/bun'-r-a/,63,0,0
+1796072349171,103,-908,200,OK,Thread Group 1-1,text,true,,11153,805,1,1,https://amath.lp.edu.ua/ua/teachers/seti-yu-o/,102,0,0
+1796072349275,70,-907,200,OK,Thread Group 1-1,text,true,,10153,805,1,1,https://amath.lp.edu.ua/ua/teachers/ryzha-i-a/,69,0,0
+1796072349346,35,-909,200,OK,Thread Group 1-1,text,true,,943,495,1,1,https://amath.lp.edu.ua/_next/static/css/5ce427bbc7b2fa72.css,35,0,0
+1796072349382,25,-910,200,OK,Thread Group 1-1,text,true,,2077,513,1,1,https://amath.lp.edu.ua/_next/static/chunks/app/%5Blocale%5D/teachers/%5Bwebpath%5D/page-9f2f35ff316e6bdd.js,24,0,0
+1796072349408,25,-911,308,Permanent Redirect,Thread Group 1-1,,true,,264,815,1,1,https://amath.lp.edu.ua/ua/teachers/dudka-m-l?_rsc=5yo0b,25,0,0
+1796072349434,25,-913,308,Permanent Redirect,Thread Group 1-1,,true,,270,817,1,1,https://amath.lp.edu.ua/ua/teachers/kushnir-r-m?_rsc=5yo0b,25,0,0
+1796072349461,25,-912,308,Permanent Redirect,Thread Group 1-1,,true,,279,820,1,1,https://amath.lp.edu.ua/ua/teachers/medyns'kyi-i-p?_rsc=5yo0b,24,0,0
+1796072349487,25,-914,308,Permanent Redirect,Thread Group 1-1,,true,,276,819,1,1,https://amath.lp.edu.ua/ua/teachers/kostrobii-p-p?_rsc=5yo0b,24,0,0
+1796072349512,127,-915,200,OK,Thread Group 1-1,text,true,,9178,805,1,1,https://amath.lp.edu.ua/ua/teachers/dudka-m-l/,126,0,0
+1796072349640,110,-916,200,OK,Thread Group 1-1,text,true,,11016,807,1,1,https://amath.lp.edu.ua/ua/teachers/kushnir-r-m/,110,0,0
+1796072349752,59,-917,200,OK,Thread Group 1-1,text,true,,7630,810,1,1,https://amath.lp.edu.ua/ua/teachers/medyns'kyi-i-p/,58,0,0
+1796072349812,52,-918,200,OK,Thread Group 1-1,text,true,,9386,809,1,1,https://amath.lp.edu.ua/ua/teachers/kostrobii-p-p/,52,0,0
+1796072349866,32,-919,308,Permanent Redirect,Thread Group 1-1,,true,,273,818,1,1,https://amath.lp.edu.ua/ua/teachers/piskozub-i-z?_rsc=5yo0b,32,0,0
+1796072349900,24,-920,308,Permanent Redirect,Thread Group 1-1,,true,,276,819,1,1,https://amath.lp.edu.ua/ua/teachers/tokarchuk-m-v?_rsc=5yo0b,24,0,0
+1796072349925,25,-923,308,Permanent Redirect,Thread Group 1-1,,true,,276,819,1,1,https://amath.lp.edu.ua/ua/teachers/gaiduchok-o-v?_rsc=5yo0b,25,0,0
+1796072349951,26,-921,308,Permanent Redirect,Thread Group 1-1,,true,,282,821,1,1,https://amath.lp.edu.ua/ua/teachers/alyeksyeyev-v-i?_rsc=5yo0b,26,0,0
+1796072349978,26,-922,308,Permanent Redirect,Thread Group 1-1,,true,,264,815,1,1,https://amath.lp.edu.ua/ua/teachers/vozna-s-m?_rsc=5yo0b,26,0,0
+1796072350005,48,-924,200,OK,Thread Group 1-1,text,true,,10965,808,1,1,https://amath.lp.edu.ua/ua/teachers/piskozub-i-z/,48,0,0
+1796072350055,71,-925,200,OK,Thread Group 1-1,text,true,,10373,809,1,1,https://amath.lp.edu.ua/ua/teachers/tokarchuk-m-v/,70,0,0
+1796072350128,25,-929,308,Permanent Redirect,Thread Group 1-1,,true,,294,825,1,1,https://amath.lp.edu.ua/ua/teachers/gap%E2%80%99yak-i-v?_rsc=5yo0b,25,0,0
+1796072350155,52,-926,200,OK,Thread Group 1-1,text,true,,10727,809,1,1,https://amath.lp.edu.ua/ua/teachers/gaiduchok-o-v/,51,0,0
+1796072350210,73,-927,200,OK,Thread Group 1-1,text,true,,11567,811,1,1,https://amath.lp.edu.ua/ua/teachers/alyeksyeyev-v-i/,72,0,0
+1796072350285,55,-928,200,OK,Thread Group 1-1,text,true,,12225,805,1,1,https://amath.lp.edu.ua/ua/teachers/vozna-s-m/,54,0,0
+1796072350342,36,-930,308,Permanent Redirect,Thread Group 1-1,,true,,282,821,1,1,https://amath.lp.edu.ua/ua/teachers/lyubins'kyi-b-b?_rsc=5yo0b,36,0,0
+1796072350379,25,-931,308,Permanent Redirect,Thread Group 1-1,,true,,267,816,1,1,https://amath.lp.edu.ua/ua/teachers/manzii-o-s?_rsc=5yo0b,25,0,0
+1796072350405,26,-933,308,Permanent Redirect,Thread Group 1-1,,true,,276,819,1,1,https://amath.lp.edu.ua/ua/teachers/oliyarnyk-n-r?_rsc=5yo0b,26,0,0
+1796072350432,29,-934,308,Permanent Redirect,Thread Group 1-1,,true,,285,822,1,1,https://amath.lp.edu.ua/ua/teachers/pabyrivs'kyi-v-v?_rsc=5yo0b,28,0,0
+1796072350463,62,-932,200,OK,Thread Group 1-1,text,true,,10125,815,1,1,https://amath.lp.edu.ua/ua/teachers/gap%E2%80%99yak-i-v/,61,0,0
+1796072350527,81,-935,200,OK,Thread Group 1-1,text,true,,10606,811,1,1,https://amath.lp.edu.ua/ua/teachers/lyubins'kyi-b-b/,81,0,0
+1796072350609,81,-936,200,OK,Thread Group 1-1,text,true,,10070,806,1,1,https://amath.lp.edu.ua/ua/teachers/manzii-o-s/,80,0,0
+1796072350691,58,-937,200,OK,Thread Group 1-1,text,true,,9531,809,1,1,https://amath.lp.edu.ua/ua/teachers/oliyarnyk-n-r/,57,0,0
+1796072350751,49,-938,200,OK,Thread Group 1-1,text,true,,12145,812,1,1,https://amath.lp.edu.ua/ua/teachers/pabyrivs'kyi-v-v/,48,0,0
+1796072343287,3516,05 Викладачі,200,"Number of samples in transaction : 77, number of failing samples : 0",Thread Group 1-1,,true,,2840151,54859,1,1,null,2702,3997,0
+1796072355497,104,-939,200,OK,Thread Group 1-1,text,true,,2228,781,1,1,https://amath.lp.edu.ua/ua/educational-programs/?_rsc=q7h1b,104,0,0
+1796072355602,25,-940,200,OK,Thread Group 1-1,text,true,,2410,511,1,1,https://amath.lp.edu.ua/_next/static/chunks/app/%5Blocale%5D/educational-programs/page-627cdf208d394e91.js,24,0,0
+1796072355628,24,-941,200,OK,Thread Group 1-1,text,true,,1467,495,1,1,https://amath.lp.edu.ua/_next/static/css/c9548cd877afc838.css,24,0,0
+1796072355653,25,-942,308,Permanent Redirect,Thread Group 1-1,,true,,384,903,1,1,https://amath.lp.edu.ua/ua/educational-programs/-prykladna-matematyka-ta-informatyka-?_rsc=1ezph,25,0,0
+1796072355679,24,-943,308,Permanent Redirect,Thread Group 1-1,,true,,345,890,1,1,https://amath.lp.edu.ua/ua/educational-programs/-finansovyi-inzhynyring-?_rsc=1ezph,24,0,0
+1796072355704,30,-945,200,OK,Thread Group 1-1,text,true,,860,880,1,1,https://amath.lp.edu.ua/ua/educational-programs/-finansovyi-inzhynyring-/,30,0,0
+1796072355735,39,-944,200,OK,Thread Group 1-1,text,true,,904,893,1,1,https://amath.lp.edu.ua/ua/educational-programs/-prykladna-matematyka-ta-informatyka-/,39,0,0
+1796072350801,271,06 Освітні програми,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-1,,true,,8598,5353,1,1,null,270,4703,0
+1796072358357,40,-946,200,OK,Thread Group 1-1,text,true,,4364,795,1,1,https://amath.lp.edu.ua/ua/vstup-2025/?_rsc=1tz3x,39,0,0
+1796072358398,99,-947,200,OK,Thread Group 1-1,bin,true,,73278,567,1,1,https://amath.lp.edu.ua/uploads/images/1782912374796-AM-2025-v2.png,61,0,0
+1796072358499,45,-949,200,OK,Thread Group 1-1,bin,true,,73403,567,1,1,https://amath.lp.edu.ua/uploads/images/1782912392629-FI-2025-v2.png,25,0,0
+1796072358546,105,-948,200,OK,Thread Group 1-1,bin,true,,300648,621,1,1,https://amath.lp.edu.ua/uploads/images/1784545664189-%D0%B4%D0%B0%D1%82%D0%B8%D0%B2%D1%81%D1%82%D1%83%D0%BF%D1%832026.jpg,25,0,0
+1796072355775,289,07 Вступ,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,451693,2550,1,1,null,150,2588,0
+1796072362401,214,-690,200,OK,Thread Group 1-1,text,true,,20178,509,1,1,https://amath.lp.edu.ua/ua/,213,0,0
+1796072362619,23,-693,304,Not Modified,Thread Group 1-1,,true,,258,566,1,1,https://amath.lp.edu.ua/_next/static/chunks/webpack-8cd85a524ff7524f.js,0,0,0
+1796072362642,31,-692,304,Not Modified,Thread Group 1-1,,true,,258,570,1,1,https://amath.lp.edu.ua/_next/static/css/dca6598743642628.css,0,0,0
+1796072362674,23,-696,304,Not Modified,Thread Group 1-1,,true,,257,549,1,1,https://amath.lp.edu.ua/_next/static/chunks/main-app-ff5200ac66e83d4b.js,0,0,0
+1796072362698,23,-694,304,Not Modified,Thread Group 1-1,,true,,258,570,1,1,https://amath.lp.edu.ua/_next/static/css/84d62fa449e57e0d.css,0,0,0
+1796072362721,23,-691,304,Not Modified,Thread Group 1-1,,true,,259,553,1,1,https://amath.lp.edu.ua/_next/static/chunks/4bd1b696-8d05ff69e32657fe.js,0,0,0
+1796072362745,24,-695,304,Not Modified,Thread Group 1-1,,true,,259,549,1,1,https://amath.lp.edu.ua/_next/static/chunks/1517-a20821bd27ee9257.js,0,0,0
+1796072362770,59,-698,304,Not Modified,Thread Group 1-1,,true,,258,548,1,1,https://amath.lp.edu.ua/_next/static/chunks/4742-2b53fe697e4dcb97.js,0,0,0
+1796072362830,23,-700,304,Not Modified,Thread Group 1-1,,true,,258,548,1,1,https://amath.lp.edu.ua/_next/static/chunks/7396-eb85ab6449b4f4c2.js,0,0,0
+1796072362854,29,-697,304,Not Modified,Thread Group 1-1,,true,,258,552,1,1,https://amath.lp.edu.ua/_next/static/chunks/13b76428-250fb8d199f8d754.js,0,0,0
+1796072362884,23,-699,304,Not Modified,Thread Group 1-1,,true,,259,548,1,1,https://amath.lp.edu.ua/_next/static/chunks/510-9b9889b8cdb6c41d.js,0,0,0
+1796072362908,23,-701,304,Not Modified,Thread Group 1-1,,true,,258,548,1,1,https://amath.lp.edu.ua/_next/static/chunks/1593-9e100221c38f3f44.js,0,0,0
+1796072362931,32,-704,304,Not Modified,Thread Group 1-1,,true,,258,567,1,1,https://amath.lp.edu.ua/_next/static/chunks/app/%5Blocale%5D/layout-c6f54f6453d8c15d.js,0,0,0
+1796072362965,23,-702,304,Not Modified,Thread Group 1-1,,true,,258,548,1,1,https://amath.lp.edu.ua/_next/static/chunks/7266-df087a1664b13941.js,0,0,0
+1796072362989,87,-703,304,Not Modified,Thread Group 1-1,,true,,258,548,1,1,https://amath.lp.edu.ua/_next/static/chunks/4571-c718a10812adcc25.js,0,0,0
+1796072363078,23,-705,304,Not Modified,Thread Group 1-1,,true,,257,564,1,1,https://amath.lp.edu.ua/_next/static/chunks/app/%5Blocale%5D/page-3eb31466535c513d.js,0,0,0
+1796072363102,24,-712,304,Not Modified,Thread Group 1-1,,true,,281,615,1,1,https://amath.lp.edu.ua/assets/images/ua.png,0,0,0
+1796072363127,31,-709,304,Not Modified,Thread Group 1-1,,true,,281,636,1,1,https://amath.lp.edu.ua/assets/images/intro_label_transparent.png,0,0,0
+1796072363159,24,-711,304,Not Modified,Thread Group 1-1,,true,,281,615,1,1,https://amath.lp.edu.ua/assets/images/en.png,0,0,0
+1796072363184,23,-713,304,Not Modified,Thread Group 1-1,,true,,281,633,1,1,https://amath.lp.edu.ua/uploads/images/1733386931727-osvit.jpg,0,0,0
+1796072363208,24,-710,304,Not Modified,Thread Group 1-1,,true,,282,624,1,1,https://amath.lp.edu.ua/assets/images/am_newlogo.png,0,0,0
+1796072363233,66,-715,304,Not Modified,Thread Group 1-1,,true,,281,630,1,1,https://amath.lp.edu.ua/uploads/images/1733386937850-ES.jpg,0,0,0
+1796072363300,22,-714,304,Not Modified,Thread Group 1-1,,true,,281,637,1,1,https://amath.lp.edu.ua/uploads/images/1733386934920-softserve.jpg,0,0,0
+1796072363323,50,-716,304,Not Modified,Thread Group 1-1,,true,,242,498,1,1,https://amath.lp.edu.ua/api/settings/1,0,0,0
+1796072363374,85,-724,308,Permanent Redirect,Thread Group 1-1,,true,,230,718,1,1,https://amath.lp.edu.ua/ua/history?_rsc=1b1ie,85,0,0
+1796072363460,25,-725,308,Permanent Redirect,Thread Group 1-1,,true,,239,721,1,1,https://amath.lp.edu.ua/ua/department?_rsc=1b1ie,24,0,0
+1796072363485,25,-726,308,Permanent Redirect,Thread Group 1-1,,true,,224,716,1,1,https://amath.lp.edu.ua/ua/heads?_rsc=1b1ie,24,0,0
+1796072363510,36,-718,304,Not Modified,Thread Group 1-1,,true,,243,499,1,1,https://amath.lp.edu.ua/api/posts/news,0,0,0
+1796072363547,24,-730,308,Permanent Redirect,Thread Group 1-1,,true,,236,720,1,1,https://amath.lp.edu.ua/ua/graduates?_rsc=1b1ie,24,0,0
+1796072363571,25,-729,308,Permanent Redirect,Thread Group 1-1,,true,,233,719,1,1,https://amath.lp.edu.ua/ua/magazine?_rsc=1b1ie,25,0,0
+1796072363597,30,-732,200,OK,Thread Group 1-1,text,true,,714,708,1,1,https://amath.lp.edu.ua/ua/history/,30,0,0
+1796072363628,23,-723,304,Not Modified,Thread Group 1-1,,true,,282,652,1,1,https://amath.lp.edu.ua/uploads/images/1744174214491-IMG_20240531_111635_782.jpg,0,0,0
+1796072363652,22,-706,304,Not Modified,Thread Group 1-1,,true,,282,675,1,1,https://amath.lp.edu.ua/_next/static/media/main_building.a4f4c0de.jpg,0,0,0
+1796072363675,31,-736,200,OK,Thread Group 1-1,text,true,,725,711,1,1,https://amath.lp.edu.ua/ua/department/,31,0,0
+1796072363707,30,-737,200,OK,Thread Group 1-1,text,true,,696,706,1,1,https://amath.lp.edu.ua/ua/heads/,30,0,0
+1796072363739,23,-739,304,Not Modified,Thread Group 1-1,,true,,281,633,1,1,https://amath.lp.edu.ua/uploads/images/1790862920370-37670.jpg,0,0,0
+1796072363763,24,-738,304,Not Modified,Thread Group 1-1,,true,,282,684,1,1,https://amath.lp.edu.ua/uploads/images/1793513344239-%D1%84%D0%BE%D1%82%D0%BE1%D1%84%D0%BC%D0%B0%D0%BB%D0%B5.jpg,0,0,0
+1796072363788,23,-740,304,Not Modified,Thread Group 1-1,,true,,282,654,1,1,https://amath.lp.edu.ua/uploads/images/1789650737710-photo_2026-09-15_23-27-48.jpg,0,0,0
+1796072363813,51,-751,200,OK,Thread Group 1-1,text,true,,717,709,1,1,https://amath.lp.edu.ua/ua/magazine/,51,0,0
+1796072363866,22,-742,304,Not Modified,Thread Group 1-1,,true,,282,654,1,1,https://amath.lp.edu.ua/uploads/images/1787738056408-photo_2026-08-26_11-12-51.jpg,0,0,0
+1796072363889,34,-752,200,OK,Thread Group 1-1,text,true,,711,710,1,1,https://amath.lp.edu.ua/ua/graduates/,34,0,0
+1796072363924,66,-756,308,Permanent Redirect,Thread Group 1-1,,true,,315,746,1,1,https://amath.lp.edu.ua/ua/svit-prykladnoyi-matematyky-u-video?_rsc=1b1ie,66,0,0
+1796072363991,59,-757,308,Permanent Redirect,Thread Group 1-1,,true,,300,741,1,1,https://amath.lp.edu.ua/ua/interv-yu-studentiv-kafedry-pm?_rsc=1b1ie,59,0,0
+1796072364051,55,-758,308,Permanent Redirect,Thread Group 1-1,,true,,233,719,1,1,https://amath.lp.edu.ua/ua/teachers?_rsc=1b1ie,55,0,0
+1796072364107,23,-743,304,Not Modified,Thread Group 1-1,,true,,282,654,1,1,https://amath.lp.edu.ua/uploads/images/1785912579209-%D1%84%D0%BE%D1%82%D0%BE3.jpg,0,0,0
+1796072364131,24,-759,308,Permanent Redirect,Thread Group 1-1,,true,,291,738,1,1,https://amath.lp.edu.ua/ua/galleries/kafedri-40-rokiv!?_rsc=1b1ie,24,0,0
+1796072364156,58,-741,304,Not Modified,Thread Group 1-1,,true,,282,654,1,1,https://amath.lp.edu.ua/uploads/images/1788871767347-%D1%84%D0%BE%D1%82%D0%BE1.JPG,0,0,0
+1796072364215,30,-760,308,Permanent Redirect,Thread Group 1-1,,true,,342,755,1,1,https://amath.lp.edu.ua/ua/galleries/-naikraschyipidruchnyk----galereya?_rsc=1b1ie,30,0,0
+1796072364246,29,-762,200,OK,Thread Group 1-1,text,true,,820,736,1,1,https://amath.lp.edu.ua/ua/svit-prykladnoyi-matematyky-u-video/,29,0,0
+1796072364277,30,-763,200,OK,Thread Group 1-1,text,true,,801,731,1,1,https://amath.lp.edu.ua/ua/interv-yu-studentiv-kafedry-pm/,30,0,0
+1796072364308,28,-767,200,OK,Thread Group 1-1,text,true,,707,709,1,1,https://amath.lp.edu.ua/ua/teachers/,28,0,0
+1796072364337,29,-769,200,OK,Thread Group 1-1,text,true,,792,728,1,1,https://amath.lp.edu.ua/ua/galleries/kafedri-40-rokiv!/,28,0,0
+1796072364367,30,-770,200,OK,Thread Group 1-1,text,true,,854,745,1,1,https://amath.lp.edu.ua/ua/galleries/-naikraschyipidruchnyk----galereya/,30,0,0
+1796072364398,24,-771,308,Permanent Redirect,Thread Group 1-1,,true,,330,751,1,1,https://amath.lp.edu.ua/ua/galleries/dual'na-osvita-spil'no-z-kompa?_rsc=1b1ie,23,0,0
+1796072364422,25,-772,308,Permanent Redirect,Thread Group 1-1,,true,,330,751,1,1,https://amath.lp.edu.ua/ua/galleries/programa-podviinyh-dyplomiv-ka?_rsc=1b1ie,25,0,0
+1796072364448,25,-773,308,Permanent Redirect,Thread Group 1-1,,true,,221,715,1,1,https://amath.lp.edu.ua/ua/aapr?_rsc=1b1ie,24,0,0
+1796072364474,25,-774,308,Permanent Redirect,Thread Group 1-1,,true,,333,752,1,1,https://amath.lp.edu.ua/ua/2025-spetsialnist-f1-prykladna-matematyka?_rsc=1b1ie,24,0,0
+1796072364499,25,-775,308,Permanent Redirect,Thread Group 1-1,,true,,270,731,1,1,https://amath.lp.edu.ua/ua/educational-programs?_rsc=1b1ie,25,0,0
+1796072364525,30,-776,200,OK,Thread Group 1-1,text,true,,839,741,1,1,https://amath.lp.edu.ua/ua/galleries/dual'na-osvita-spil'no-z-kompa/,30,0,0
+1796072364556,31,-777,200,OK,Thread Group 1-1,text,true,,838,741,1,1,https://amath.lp.edu.ua/ua/galleries/programa-podviinyh-dyplomiv-ka/,31,0,0
+1796072364588,31,-778,200,OK,Thread Group 1-1,text,true,,702,705,1,1,https://amath.lp.edu.ua/ua/aapr/,31,0,0
+1796072364620,28,-779,200,OK,Thread Group 1-1,text,true,,843,742,1,1,https://amath.lp.edu.ua/ua/2025-spetsialnist-f1-prykladna-matematyka/,28,0,0
+1796072364649,28,-781,200,OK,Thread Group 1-1,text,true,,754,721,1,1,https://amath.lp.edu.ua/ua/educational-programs/,28,0,0
+1796072364679,31,-783,308,Permanent Redirect,Thread Group 1-1,,true,,252,725,1,1,https://amath.lp.edu.ua/ua/dual-education?_rsc=1b1ie,30,0,0
+1796072364711,25,-782,308,Permanent Redirect,Thread Group 1-1,,true,,239,721,1,1,https://amath.lp.edu.ua/ua/coursemaps?_rsc=1b1ie,25,0,0
+1796072364737,24,-785,308,Permanent Redirect,Thread Group 1-1,,true,,236,720,1,1,https://amath.lp.edu.ua/ua/companies?_rsc=1b1ie,24,0,0
+1796072364762,30,-787,308,Permanent Redirect,Thread Group 1-1,,true,,239,721,1,1,https://amath.lp.edu.ua/ua/invitation?_rsc=1b1ie,30,0,0
+1796072364792,25,-788,308,Permanent Redirect,Thread Group 1-1,,true,,276,733,1,1,https://amath.lp.edu.ua/ua/finansovyi-inzhyniryng?_rsc=1b1ie,25,0,0
+1796072364817,28,-789,200,OK,Thread Group 1-1,text,true,,739,715,1,1,https://amath.lp.edu.ua/ua/dual-education/,28,0,0
